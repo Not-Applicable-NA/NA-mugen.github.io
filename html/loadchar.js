@@ -34,7 +34,7 @@ const charDataList = [
                 "backgroundImage": ""
             }
         ],
-        "downloadLink": "https://drive.google.com/uc?id=1pLM8H10l87xPboDarBMi4R-intGILW7l"
+        "downloadLink": "https://drive.google.com/file/d/18_C7OryJLSUhPImERala-OVLlUc5cM1W/view"
     },
     {
         "charId": 2,
@@ -82,7 +82,7 @@ const charDataList = [
                 "backgroundImage": ""
             }
         ],
-        "downloadLink": "https://drive.google.com/uc?id=16xvZU_57AeDRqDDN3DiTM3K-14mfXAOd"
+        "downloadLink": "https://drive.google.com/drive/folders/1KuJyz4pUdWl_wPRGt_nW_jEp96eP3zfH"
     },
     {
         "charId": 3,
@@ -103,7 +103,7 @@ const charDataList = [
                 "backgroundImage": ""
             }
         ],
-        "downloadLink": "https://drive.google.com/uc?id=1pQnUXPMWacPB-LYU7SS8eyWjkyiSgBjN"
+        "downloadLink": "https://drive.google.com/file/d/10Xk3Q-PXyp2vi5P1cgH7HffYkNR3NtVc/view"
     },
     {
         "charId": 4,
@@ -124,7 +124,7 @@ const charDataList = [
                 "backgroundImage": ""
             }
         ],
-        "downloadLink": "https://drive.google.com/uc?id=1a8ujlAftl56Qcn696TR0oXXIwppgiGCR"
+        "downloadLink": "https://drive.google.com/file/d/1UYhx-H9hMrcIqkelAxBRaxo_ECAvzFZi/view"
     },
     {
         "charId": 5,
